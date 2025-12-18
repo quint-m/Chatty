@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dracula">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="app.css" />
+    <script src="./index.js" defer></script>
+    <title>Chat App</title>
+  </head>
+  <body class="flex min-h-screen items-center justify-center">
+    <!-- <h1>Chat App</h1>
+
+    <h2 id="status">Status: Disconnected</h2>
+
+    <h3>Messages:</h3>
+    <ul id="messages"></ul>
+
+    <label for="messageInput">New Message:</label>
+    <input type="text" id="messageInput" placeholder="Type your message here...">
+    <button id="sendButton">Send</button> -->
+    <div class="mockup-phone">
+      <div class="mockup-phone-camera"></div>
+      <div
+        class="mockup-phone-display text-white flex flex-col items-center justify-end bg-neutral-900 relative"
+      >
+        <div id="chat-box" class="chat-box p-4 overflow-y-auto w-full">
+          <!-- <div class="chat chat-start">
+            <div class="chat-bubble">
+              It's over Anakin,
+              <br />
+              I have the high ground.
+            </div>
+          </div>
+          <div class="chat chat-end">
+            <div class="chat-bubble">You underestimate my power!</div>
+          </div> -->
+        </div>
+
+        <div class="flex flex-row items-center justify-around p-4 gap-2">
+          <input
+            id="messageInput"
+            type="text"
+            placeholder="Type here"
+            class="input radius-2xl z-1"
+          />
+          <button id="sendButton" class="btn btn-circle z-1">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="#ffffff"
+            >
+              <path
+                d="M24 0l-6 22-8.129-7.239 7.802-8.234-10.458 7.227-7.215-1.754 24-12zm-15 16.668v7.332l3.258-4.431-3.258-2.901z"
+              />
+            </svg>
+          </button>
+        </div>
+        <img
+          class="absolute inset-0 w-full h-full object-cover"
+          alt="wallpaper"
+          src="https://img.daisyui.com/images/stock/453966.webp"
+        />
+      </div>
+    </div>
+  </body>
+</html>
